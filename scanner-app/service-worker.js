@@ -1,9 +1,9 @@
 const CACHE_NAME = 'qr-scanner-v1';
 const ASSETS = [
-    '/ikigai-qr-scanner',
-    '/ikigai-qr-scanner/index.html',
-    '/ikigai-qr-scanner/manifest.json',
-    '/ikigai-qr-scanner/icon.png',
+    '/ayni-qr-scanner',
+    '/ayni-qr-scanner/index.html',
+    '/ayni-qr-scanner/manifest.json',
+    '/ayni-qr-scanner/icon.png',
     'https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js'
 ];
 
