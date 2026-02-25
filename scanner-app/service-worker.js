@@ -1,9 +1,9 @@
 const CACHE_NAME = 'qr-scanner-v1';
 const ASSETS = [
-    '/efectividad-qr-scanner',
-    '/efectividad-qr-scanner/index.html',
-    '/efectividad-qr-scanner/manifest.json',
-    '/efectividad-qr-scanner/icon.png',
+    '/premium-qr-scanner',
+    '/premium-qr-scanner/index.html',
+    '/premium-qr-scanner/manifest.json',
+    '/premium-qr-scanner/icon.png',
     'https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js'
 ];
 

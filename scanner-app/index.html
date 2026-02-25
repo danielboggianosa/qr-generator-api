@@ -4,15 +4,15 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>BNI Efectividad QR Scanner</title>
-        <link rel="manifest" href="/efectividad-qr-scanner/manifest.json">
-        <link rel="icon" href="/efectividad-qr-scanner/icon.png" type="image/png">
+        <title>BNI Premium QR Scanner</title>
+        <link rel="manifest" href="/premium-qr-scanner/manifest.json">
+        <link rel="icon" href="/premium-qr-scanner/icon.png" type="image/png">
         <meta name="theme-color" content="#D40000">
         <script src="https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js"></script>
         <script>
             if ('serviceWorker' in navigator) {
                 window.addEventListener('load', () => {
-                    navigator.serviceWorker.register('/efectividad-qr-scanner/service-worker.js')
+                    navigator.serviceWorker.register('/premium-qr-scanner/service-worker.js')
                         .then(registration => {
                             console.log('ServiceWorker registration successful');
                         })
@@ -314,8 +314,7 @@
 
     <body>
         <header>
-            <h1>BNI Efectividad QR Scanner</h1><button id="install-btn" class="btn-install"
-                style="display: none;">Instalar
+            <h1>BNI Premium QR Scanner</h1><button id="install-btn" class="btn-install" style="display: none;">Instalar
                 App</button>
         </header>
         <div class="tab-container"><button class="tab-btn active" onclick="switchTab('scan')">Escanear
@@ -342,9 +341,9 @@
         </div>
         <footer>
             <p>&copy;
-                2025 BNI Efectividad QR Scanner. Todos los derechos reservados.</p>
+                2025 BNI Premium QR Scanner. Todos los derechos reservados.</p>
             <p>Desarrollado por Global S1</p>
-            <p>Version 1.3.8</p>
+            <p>Version 1.4.8</p>
         </footer>
         <script>const reader = document.getElementById('reader');
             const resultContainer = document.getElementById('result-container');
@@ -398,7 +397,7 @@
 
                 try {
                     // Fetch details by ID
-                    const response = await fetch(`https://n8n.globals.one/webhook/4561933b-5e7d-412b-a02e-cf9b6bec5212?ID=${uuid}`);
+                    const response = await fetch(`https://n8n.globals.one/webhook/b12a5a52-2a5f-4609-bb6c-769c07f58ab4?ID=${uuid}`);
                     const data = await response.json();
 
                     if (Array.isArray(data) && data.length > 0) {
@@ -468,7 +467,7 @@
 
                     try {
                         // Confirmar asistencia
-                        const response = await fetch('https://n8n.globals.one/webhook/26f668a0-5824-4bd1-a2c3-0a4bf1648b51', {
+                        const response = await fetch('https://n8n.globals.one/webhook/1327e33f-0db7-45b0-a130-f2b28d126b37', {
                             method: 'POST',
                             headers: {
                                 'Content-Type': 'application/json',
@@ -575,7 +574,7 @@
                 loading.style.display = 'block';
 
                 try {
-                    const response = await fetch(`https://n8n.globals.one/webhook/4561933b-5e7d-412b-a02e-cf9b6bec5212?name=${encodeURIComponent(query)}`);
+                    const response = await fetch(`https://n8n.globals.one/webhook/b12a5a52-2a5f-4609-bb6c-769c07f58ab4?name=${encodeURIComponent(query)}`);
                     const data = await response.json(); // Array of users
 
                     loading.style.display = 'none';
